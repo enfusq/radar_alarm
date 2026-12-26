@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./qwen.md)",
+      "Read(qwen.md)",
+      "Read(/home/enfusq/Documents/projects/radar_alarm/qwen.md)"
+    ]
+  }
+}
