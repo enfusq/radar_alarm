@@ -20,6 +20,8 @@ word lore kept out of the code and the experiment report.
 | announce rule | the "trigger rule": ≥2 consecutive hits inside a 60 ms window |
 | range ranger (`alarm.py`, `alarm_tui.py`) | the proximity tool; filenames keep "alarm" |
 | target | the bench object — the person (~4.5–4.8 m), the plane, or a panel |
+| soft target | the person or plywood — lossy dielectric bench object (was phrased "live/living target") |
+| dynamic equivalent | the 250 m/s speed test (brief §4.2) |
 | flight config | the config chosen for the rocket's flight |
 
 ## Bench lore

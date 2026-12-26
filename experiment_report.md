@@ -1,7 +1,7 @@
 # A121 Ranger — experiment report
 
 Chronological lab journal: Experiment B (refresh rate), bench benchmarks,
-Experiment A preview (15 m detection), person-at-5 m (live soft target).
+Experiment A preview (15 m detection), person-at-5 m (soft target).
 
 Hardware: Waveshare A121 (Acconeer A121 SoC + STM32L432), USB UART bridge,
 firmware = **Exploration Server (service mode)** via `acconeer-exptool`.
@@ -164,9 +164,9 @@ brief's "≥2 consecutive confirm" rule (validated: 100% of windows). Key reason
    plywood at 15 m adds ~2 dB path loss + the dielectric penalty (brief §3).
    The 15 m target placement (Exp A static test) is still the open item.
 
-## Person-at-5m — live soft target (2026-12-23)
+## Person-at-5m — soft target (2026-12-23)
 
-A person stands at 5 m (echo at **5.04 m**). Humans are lossy, curved, living
+A person stands at 5 m (echo at **5.04 m**). Humans are lossy, curved soft
 targets — a better proxy for the plywood plane than the static walls. A second
 flickering reflector sits at ~3.1 m with identical stats (jitter 27 mm, CV 25%);
 identity unknown (see Open).
@@ -194,8 +194,8 @@ identity unknown (see Open).
    only 2 consecutive hits, so even 50–90% per-frame detection reaches ≥92–100%
    of windows. Per-frame ≥90% is the harder clause — met by h32 (92.7%), not
    h16 (88.9%).
-4. **Recommended live-target config**: h32 / 12 cm / gain 8 → 99 Hz, det 92.7%,
-   announce 99.4% — passes both success clauses at 5 m. For ≥100 Hz strictly:
+4. **Recommended soft-target config**: h32 / 12 cm / gain 8 → 99 Hz, det 92.7%,
+   announce 99.4% — passes both criteria at 5 m. For ≥100 Hz strictly:
    h16 / gain 8 → 190 Hz, announce 100% (per-frame 88.9%, just under 90%).
 5. Still pending: the target at **15 m** (person at 5 m only covers the
    5 m announce range) and plywood-vs-metal.
@@ -213,7 +213,7 @@ identity unknown (see Open).
 
 ## Open / next
 
-- Scene map (2026-12-23): the living target moved 6.5 → 5 → 4.5 m and is
+- Scene map (2026-12-23): the target moved 6.5 → 5 → 4.5 m and is
   believed at **~4.5–4.8 m** (echo 4.80 m @69% — the only reflector tracking
   their moves; flickeriest far zone, CV 22%). A transient ~0.96 m echo appeared
   and vanished (a hand reaching in, or an object) — not the target. Persistent:
@@ -224,4 +224,4 @@ identity unknown (see Open).
 - Experiment A proper: target at 10/12/15/18 m and 0/5/15° off-axis, plus a
   metal plate for the plywood comparison. Person-at-5m covers the 5 m announce
   range only.
-- Dynamic 250 m/s equivalent: range-migration trick or a moving target (brief §4.2).
+- Dynamic equivalent: range-migration trick or a moving target (brief §4.2).
